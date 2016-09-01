@@ -1,0 +1,4 @@
+- [Home](https://github.com/KHP-Informatics/RADAR-frontend/wiki)
+- [Architecture](Architecture)
+- [Data](Data)
+  - [Mental Health](Mental-Health)
