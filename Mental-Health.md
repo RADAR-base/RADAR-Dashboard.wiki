@@ -1,4 +1,4 @@
-1
+Questions
 ```json
 [
     {
@@ -31,7 +31,7 @@
 ]
 ```
 
-2
+Scores
 ```json
 [
     {   "form": "Mental Health",
@@ -82,7 +82,7 @@
 ]
 ```
 
-3
+Submissions
 ```json
 [
     {   "form": "Mental Health",
