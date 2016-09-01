@@ -1,1 +1,1 @@
-Welcome to the RADAR-frontend wiki!
+Welcome to the RADAR-Frontend wiki!
