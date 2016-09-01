@@ -1,4 +1,3 @@
-## RADAR-frontend
 Frontend application for the RADAR-CNS project
 
 ### Index:
